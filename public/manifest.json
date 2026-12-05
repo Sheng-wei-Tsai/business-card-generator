@@ -1,0 +1,17 @@
+{
+  "name": "Digital Business Card",
+  "short_name": "Digital Card",
+  "description": "16-style digital business card generator with iOS AirDrop, Android Quick Share, and native vCard export.",
+  "start_url": "/card",
+  "display": "standalone",
+  "background_color": "#060913",
+  "theme_color": "#060913",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
