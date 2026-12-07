@@ -41,7 +41,7 @@ export const DEFAULT_CARD: BusinessCardData = {
   tagline: "TypeScript · Python · Go · Rust · AWS · LLM Evals",
   email: "henrytsaiqut@gmail.com",
   phone: "",
-  website: "https://gradland.au",
+  website: "https://byhenrytsai.com",
   github: "github.com/Sheng-wei-Tsai",
   linkedin: "linkedin.com/in/henry-tsai-973438294",
   theme: "executive-obsidian",
